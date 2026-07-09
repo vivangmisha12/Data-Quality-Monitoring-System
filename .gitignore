@@ -1,0 +1,14 @@
+# Configuration / Secrets
+python_code/config.py
+
+# Datasets (Raw data is too large for GitHub)
+dataset/
+
+# Logs and Output Reports
+pipeline.log
+excel/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
